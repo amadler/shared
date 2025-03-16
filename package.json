@@ -1,0 +1,13 @@
+{
+  "name": "guitar-neck-shared",
+  "version": "1.0.0",
+  "description": "shared types and configuration for guitar-neck-app",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "author": "Andrzej Madler",
+  "license": "ISC",
+  "types": "./dist/index.d.ts"
+}
