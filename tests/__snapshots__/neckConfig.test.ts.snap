@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`neckConfig should match snapshot 1`] = `
+{
+  "chromaticNotes": [
+    "C",
+    "C#",
+    "D",
+    "D#",
+    "E",
+    "F",
+    "F#",
+    "G",
+    "G#",
+    "A",
+    "A#",
+    "B",
+  ],
+  "markedFrets": [
+    3,
+    5,
+    7,
+    9,
+    15,
+    17,
+    19,
+    21,
+  ],
+  "markedTwelveFrets": [
+    12,
+    24,
+  ],
+  "numberOfFrets": 24,
+  "numberOfStrings": 6,
+  "stringNotes": [
+    "E",
+    "B",
+    "G",
+    "D",
+    "A",
+    "E",
+  ],
+}
+`;

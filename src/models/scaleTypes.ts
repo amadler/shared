@@ -3,7 +3,7 @@ export interface ScalePattern {
   intervals: number[];
 }
 
-export const SCALE_PATTERNS: ScalePattern[] = [
+export const SCALE_PATTERNS: ReadonlyArray<ScalePattern> = [
   {
     name: "major",
     intervals: [2, 2, 1, 2, 2, 2, 1]
@@ -58,7 +58,7 @@ export const SCALE_PATTERNS: ScalePattern[] = [
   },
   {
     name: "melodic-minor-descending",
-    intervals: [2, 2, 1, 2, 2, 1, 2]
+    intervals: [2, 1, 2, 2, 1, 2, 2]
   },
   {
     name: "whole-tone",
@@ -102,7 +102,7 @@ export const SCALE_PATTERNS: ScalePattern[] = [
   },
   {
     name: "japanese-scale",
-    intervals: [1, 4, 2, 4]
+    intervals: [1, 4, 2, 1, 4]
   },
   {
     name: "flamenco-scale",
@@ -120,8 +120,8 @@ export const SCALE_PATTERNS: ScalePattern[] = [
     name: "tritone-scale",
     intervals: [1, 3, 1, 3, 1, 3]
   },
-  {
-    name: 'custom_metal_riff',
-    intervals: [2, 1, 2, 1, 1, 2, 1],
-  }
+  // {
+  //   name: 'custom_metal_riff',
+  //   intervals: [2, 1, 2, 1, 1, 2, 1], // BUG: intervals sum to 10, not 12
+  // }
 ];

@@ -1,0 +1,221 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`CHORD_PATTERNS should match snapshot 1`] = `
+[
+  {
+    "intervals": [
+      4,
+      3,
+    ],
+    "name": "major",
+  },
+  {
+    "intervals": [
+      3,
+      4,
+    ],
+    "name": "minor",
+  },
+  {
+    "intervals": [
+      3,
+      3,
+    ],
+    "name": "diminished",
+  },
+  {
+    "intervals": [
+      4,
+      4,
+    ],
+    "name": "augmented",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      3,
+    ],
+    "name": "dominant-7th",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      4,
+    ],
+    "name": "major-7th",
+  },
+  {
+    "intervals": [
+      3,
+      4,
+      3,
+    ],
+    "name": "minor-7th",
+  },
+  {
+    "intervals": [
+      3,
+      3,
+      4,
+    ],
+    "name": "half-diminished-7th",
+  },
+  {
+    "intervals": [
+      3,
+      3,
+      3,
+    ],
+    "name": "diminished-7th",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      3,
+      4,
+    ],
+    "name": "9",
+  },
+  {
+    "intervals": [
+      3,
+      4,
+      3,
+      4,
+    ],
+    "name": "minor-9",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      4,
+      3,
+    ],
+    "name": "major-9",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      3,
+      4,
+      3,
+    ],
+    "name": "11",
+  },
+  {
+    "intervals": [
+      3,
+      4,
+      3,
+      4,
+      3,
+    ],
+    "name": "minor-11",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      3,
+      4,
+      3,
+      4,
+    ],
+    "name": "13",
+  },
+  {
+    "intervals": [
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+    ],
+    "name": "minor-13",
+  },
+  {
+    "intervals": [
+      2,
+      5,
+    ],
+    "name": "sus2",
+  },
+  {
+    "intervals": [
+      5,
+      2,
+    ],
+    "name": "sus4",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      7,
+    ],
+    "name": "add9",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      10,
+    ],
+    "name": "add11",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      14,
+    ],
+    "name": "add13",
+  },
+  {
+    "intervals": [
+      4,
+      2,
+      4,
+    ],
+    "name": "7♭5",
+  },
+  {
+    "intervals": [
+      4,
+      4,
+      2,
+    ],
+    "name": "7♯5",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      3,
+      3,
+    ],
+    "name": "7♭9",
+  },
+  {
+    "intervals": [
+      4,
+      3,
+      3,
+      5,
+    ],
+    "name": "7♯9",
+  },
+  {
+    "intervals": [
+      7,
+    ],
+    "name": "5",
+  },
+]
+`;

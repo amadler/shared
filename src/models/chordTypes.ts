@@ -3,7 +3,7 @@ export interface ChordPattern {
   intervals: number[];
 }
 
-export const CHORD_PATTERNS: ChordPattern[] = [
+export const CHORD_PATTERNS: ReadonlyArray<ChordPattern> = [
   {
     name: "major",
     intervals: [4, 3]

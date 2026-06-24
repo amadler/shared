@@ -5,7 +5,7 @@ export interface NeckConfig {
   numberOfFrets: number;
   numberOfStrings: number;
   markedFrets: number[];
-  markedTwelffeFrets: number[];
+  markedTwelveFrets: number[];
 }
 
 /**
@@ -39,5 +39,5 @@ export const neckConfig: NeckConfig = {
   numberOfFrets: 24,
   numberOfStrings: 6,
   markedFrets: [3, 5, 7, 9, 15, 17, 19, 21],
-  markedTwelffeFrets: [12,24],
+  markedTwelveFrets: [12,24],
 };
