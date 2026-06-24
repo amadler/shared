@@ -1,6 +1,6 @@
 {
   "name": "guitar-neck-shared",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "shared types and configuration for guitar-neck-app",
   "main": "dist/index.js",
   "scripts": {
